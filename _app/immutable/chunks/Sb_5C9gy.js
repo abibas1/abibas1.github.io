@@ -1,0 +1,1 @@
+var e=`study-app.clock-shift-days`;function t(){try{return Math.max(0,Number(localStorage.getItem(e))||0)}catch{return 0}}function n(t){try{t>0?localStorage.setItem(e,String(t)):localStorage.removeItem(e)}catch{}}var r=()=>Date.now()+t()*864e5;export{n,t as r,r as t};
