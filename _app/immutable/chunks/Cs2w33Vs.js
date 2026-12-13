@@ -1,0 +1,1 @@
+import{ht as e,vt as t}from"./NH_l46AE.js";var n=Symbol(`listening-only`),r=e=>{t(n,()=>e)},i=()=>(e(n)??(()=>!1))();export{r as n,i as t};
