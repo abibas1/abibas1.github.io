@@ -1,0 +1,1 @@
+function e(e){let t=e.replace(/\D/g,``);return t.length>=10&&t.length<=15?t.slice(-10):null}function t(e){let t=e.trim().toLocaleLowerCase(`tr`).replace(/ı/g,`i`).replace(/ç/g,`c`);return[`hoca`,`hodja`,`hoja`,`ходжа`,`ходжа`,`ходжа`,`хожа`].includes(t)?`Hoca`:null}var n=e=>/^\d{10}$/.test(e??``);export{e as n,t as r,n as t};
