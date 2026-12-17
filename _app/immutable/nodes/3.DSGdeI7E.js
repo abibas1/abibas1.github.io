@@ -1,0 +1,1 @@
+import{_t as e,gt as t,pt as n,q as r}from"../chunks/NH_l46AE.js";import{n as i}from"../chunks/CfmRBPix.js";import{t as a}from"../chunks/ChXQdaRM.js";function o(o,s){e(s,!0);{let e=n(i);a(o,{get homework(){return r(e)},back:!0})}t()}export{o as component};

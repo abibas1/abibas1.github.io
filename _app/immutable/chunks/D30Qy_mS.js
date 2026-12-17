@@ -1,1 +1,0 @@
-import{t as e}from"./BRURhG4O.js";import{o as t}from"./D4tsbzO1.js";import"./Czlx6f7n.js";import"./DaYr4P0V.js";var n=()=>e()||t();function r(e){return[...new Set(e.flatMap(e=>e.content?.open_topics??[]))]}export{n,r as t};
