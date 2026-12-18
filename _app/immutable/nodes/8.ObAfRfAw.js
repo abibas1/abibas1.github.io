@@ -1,0 +1,1 @@
+import{_t as e,gt as t,pt as n,q as r}from"../chunks/NH_l46AE.js";import{t as i}from"../chunks/DQxLu3Rx.js";import"../chunks/UH0tPwHV.js";import{t as a}from"../chunks/B9-JwLNh.js";function o(o,s){e(s,!0);let c=n(()=>i.url.searchParams.get(`q`)??`block`);a(o,{get question(){return r(c)},at:0,total:4,onanswer:()=>{},onskip:()=>{},onback:()=>{}}),t()}export{o as component};

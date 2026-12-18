@@ -1,0 +1,1 @@
+function e(e){return t(e).flat()}function t(e){let t=[...e].sort((e,t)=>Date.parse(e.createdAt)-Date.parse(t.createdAt)),n=[],r=-1/0;for(let e of t){let t=Date.parse(e.createdAt);(t-r>=72e5||!n.length)&&n.push([]),n[n.length-1].push(e),r=t}return n.reverse()}export{e as n,t};
