@@ -1,0 +1,1 @@
+var e=(e,t,n)=>e.map((e,r)=>r===t?n:e);function t(e,t,n,r){let i=e.map((e,r)=>r===t?n:e),a=i.indexOf(r);return{filled:i,selected:a>=0?a:t}}export{e as n,t};
