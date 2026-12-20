@@ -1,0 +1,1 @@
+import{t as e}from"./BRURhG4O.js";import{r as t}from"./DA7EMAh8.js";var n=(e,t)=>!!e&&(!t||e?.track===`advanced`&&e.teacher===!0),r=()=>n(t(),e())?`/course`:`/`;export{r as n,n as t};
