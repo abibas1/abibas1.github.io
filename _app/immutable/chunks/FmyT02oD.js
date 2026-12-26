@@ -1,0 +1,1 @@
+import{X as e,tt as t}from"./NH_l46AE.js";import{s as n}from"./B1vDZipm.js";function r(r){let i=!0;t(()=>{r(),i?i=!1:e(n)})}export{r as t};
